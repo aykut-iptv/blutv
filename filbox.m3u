@@ -19,3 +19,13 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196693&exte
 https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1kSh0kI-X3SErR_7Eg3osSIGs7h3711tI" tvg-id="BEYAZ.TV.HD.tr" group-title="General" tvg-chno="10",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1YLxvs18RbG6sv70T8WG40RZVWod0PWPu" tvg-id="TRT.HABER.HD.tr" group-title="News" tvg-chno="11",TRT Haber
+http://tv-trthaber.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1Lp1PB8UIBtKq2-2rVK8UIyMU_hFPNsR-" tvg-id="CNN.TÜRK.HD.tr" group-title="News" tvg-chno="12",CNN Türk
+http://izlego.minikirppis-com.workers.dev/ID=427315396743dfe9212c50
+#EXTINF:-1 tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801838399.png" tvg-id="NTV.HD.tr" group-title="News" tvg-chno="13",NTV
+https://dogus.daioncdn.net/ntv/ntv_1080p.m3u8?app=ntv_web&ce=3
+#EXTINF:-1 tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801838386.png" tvg-id="24.TV.tr" group-title="News" tvg-chno="14",24
+https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=12vm2BPX1y8wqILMJwzWVLSfrrFKGZuam" tvg-id="A.HABER.HD.tr" group-title="News" tvg-chno="15",A Haber
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8
