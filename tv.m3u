@@ -399,7 +399,7 @@ https://dash3.antik.sk/live/test_arirang/playlist.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 #EXTINF:-1 tvg-logo="https://drive.google.com/uc?export=view&id=17pVGlKSuMwRa5Q_O3505UbKRUQN6ehNr" tvg-id="TRT.KURDİ.tr" group-title="International" tvg-chno="380",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://www.aztv.az/theme/img/logo.svg" tvg-id="" group-title="Azerbaijan" tvg-chno="381",AzTV 1
+#EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1Cacsb8OlMDce-_9mBZoDW2spau0CcKeJ" tvg-id="" group-title="Azerbaijan" tvg-chno="381",AzTV 1
 https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1PFIFtIPXr20F_H5XEqvzZvulTCIiUl35" tvg-id="" group-title="Azerbaijan" tvg-chno="389",Azad TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
