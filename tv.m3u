@@ -14,7 +14,7 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196696&exte
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1mPxmhf5vl0xFw6EopPorjzaxFkmplsNl" tvg-id="ATV.HD.tr" group-title="General" tvg-chno="25",ATV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196698&extension=ts&play_token=6k77AngOgl
 #EXTINF:-1 tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801838440.png" tvg-id="FOX.HD.tr" group-title="General" tvg-chno="26",NOW
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196710&extension=ts&play_token=Vinm127vDi
+https://nowtv.dunyanin-yabancisi.workers.dev/now.m3u8
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1cls804EPAFFquavfEGAffhLig9BnlTjO" tvg-id="STAR.TV.HD.tr" group-title="General" tvg-chno="27",Star TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196711&extension=ts&play_token=nggIpK8Ukz
 #EXTINF:-1 tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801839104.png" tvg-id="TV8.tr" group-title="General" tvg-chno="28",TV8
