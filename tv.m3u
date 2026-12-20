@@ -421,10 +421,20 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624
 https://tv-trtkurdi.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1Cacsb8OlMDce-_9mBZoDW2spau0CcKeJ" tvg-id="" group-title="Azerbaijan" tvg-chno="381",AzTV 1
 https://operativmm.az/tvs/az/stream9/index.m3u8
-#EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1PFIFtIPXr20F_H5XEqvzZvulTCIiUl35" tvg-id="" group-title="Azerbaijan" tvg-chno="389",Azad TV
+#EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1PFIFtIPXr20F_H5XEqvzZvulTCIiUl35" tvg-id="" group-title="Azerbaijan" tvg-chno="384",Azad TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-logo="https://www.gunaz.tv/frontend/images/logo.png" tvg-id="" group-title="Azerbaijan" tvg-chno="390",GünAz TV
+#EXTINF:-1 tvg-logo="https://teleradio.az/wp-content/uploads/2021/01/logo.png" tvg-id="" group-title="Azerbaijan" tvg-chno="385",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.arb24.arbtv.az/assets/uploads/sites/logo_arb24.png" tvg-id="" group-title="Azerbaijan" tvg-chno="386",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14701/logo_256_1659592190.png" tvg-id="" group-title="Azerbaijan" tvg-chno="387",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 tvg-logo="https://www.gunaz.tv/frontend/images/logo.png" tvg-id="" group-title="Azerbaijan" tvg-chno="388",GünAz TV
 https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/di3XX5L.png" tvg-id="" group-title="Azerbaijan" tvg-chno="389",Az Star TV
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%C4%B0dman_TV_%282019%29.png/1280px-%C4%B0dman_TV_%282019%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="" group-title="Azerbaijan" tvg-chno="390",Idman TV
+https://operativmm.az/tvs/idman/stream4/stream.m3u8
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1_sJKU0ZH6SrXXcPeHTqFPPZymoTysGWB" tvg-id="" group-title="Azerbaijan" tvg-chno="391",CBC Sport
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/LVFGLXHUW45A8PBECGUURD6K/2193/index.m3u8
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=12PCAnbo6tYnfuZD3jVJ6RGWxC1BFXaQi" tvg-id="" group-title="Azerbaijan" tvg-chno="392",Ayaz TV
