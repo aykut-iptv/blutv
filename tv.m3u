@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/w_Bein_Movies_Stars_250x150_2022.png" tvg-id="" group-title="Movies Series" tvg-chno="13",beIN Movies Stars
+https://xbyte.lxi.be/vavo.php?ID=1963748784
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1fnZgT7AQt6ntxABHq2MEPXjWjXQknsfv" tvg-id="" group-title="Movies Series" tvg-chno="17",beIN Movies Türk
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197155&extension=ts&play_token=bGp1orGGzP
 #EXTINF:-1 tvg-logo="https://drive.google.com/thumbnail?id=1Ce7u28wVPTKeR7Vjg6-_Sod0-e80t9oI" tvg-id="" group-title="Documentary" tvg-chno="18",beIN İZ
